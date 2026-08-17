@@ -48,8 +48,8 @@ export default function Portfolio() {
   const projects = [
     {
       id: 1,
-      title: 'TaskMaster Pro',
-      description: 'A comprehensive task management app built with SwiftUI and Core Data. Features include custom animations, dark mode support, and iCloud sync.',
+      title: 'IncomeUltra App',
+      description: 'A comprehensive finance management app built with SwiftUI and Core Data. Features include custom animations, dark mode support, and iCloud sync.',
       tech: ['SwiftUI', 'Core Data', 'CloudKit', 'Combine'],
       image: '/api/placeholder/400/250',
       github: 'https://github.com/Jeffrey-14',
@@ -58,9 +58,9 @@ export default function Portfolio() {
 
     {
       id: 2,
-      title: 'WeatherWise',
+      title: 'To-Do-List App',
       description: 'Real-time weather application with beautiful animations and location-based forecasts. Integrated with OpenWeather API.',
-      tech: ['UIKit', 'Core Location', 'Alamofire', 'Lottie'],
+      tech: ['Swift', 'SwiftUI', 'Xcode', 'iOS'],
       image: '/api/placeholder/400/250',
       github: 'https://github.com/Jeffrey-14',
       appstore: 'https://apps.apple.com/app/weatherwise'
